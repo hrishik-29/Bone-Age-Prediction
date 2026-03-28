@@ -1,0 +1,15 @@
+# Datasets and generated CSVs
+boneage-training-dataset/
+boneage-test-dataset/
+*.csv
+
+# Cache and compiled output
+__pycache__/
+*.pyc
+
+# IDEs
+.idea/
+.vscode/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
